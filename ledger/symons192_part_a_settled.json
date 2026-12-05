@@ -1,0 +1,234 @@
+{
+  "A": [
+    [
+      9,
+      3
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      19,
+      2
+    ]
+  ],
+  "B": [
+    [
+      22,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "base_cnf_w15_sha256": "2483ca020acc86eb478de0f02778051bbe33b40e29f94c168be2790cd85e7746",
+  "budget_s": 6600.0,
+  "checkpoint_binding": {
+    "binding_digest": "ec2bc231f2e233dd21e2228f9e1b310d8790ab6c92d8fd1e9fd4114c952bca76",
+    "input_shas": {
+      "HX_sha256": "7a14b99a12717905cde4b2879a310e2058fd4e445e8c17fec97e8912f88b43e3",
+      "HZ_sha256": "03cfe74762f9401f3ca8e465e74ec15d27d0095a9dff9dc887501df7b354e837",
+      "LX_sha256": "b0bc3f6ba5a472679292cdea3a694e0d7491dd2869bcb2304046b9cee2f73ff7",
+      "ag2_2_sector_sym_lean_sha256": "2e3fbcfe5a720267aeb98b32e4fb700c451a12e3c3e86bbb260d32faf930519e",
+      "ah1_1_w15_full_leaves_jsonl_sha256": "7aba6df9fbc6bcc551c9de1113a75673a6cf23a9f221270d66bda2989064bd19",
+      "base_cnf_w15_sha256": "2483ca020acc86eb478de0f02778051bbe33b40e29f94c168be2790cd85e7746"
+    },
+    "solver_tag": "cadical-drat-trim-28core-streaming",
+    "verifier_sha": "22d9b9f8679fe12ca3c9880a52ee319565685ff10a630c3e1905b03da5be107d"
+  },
+  "code_id": "Symons-192-20-w8",
+  "drat_certified_lower_bound": 15,
+  "encoding_efficiency_kd2_over_n": null,
+  "exact_d": null,
+  "exact_distance_settled": false,
+  "exact_upper_bound_witness_weight": 16,
+  "final_witness_check": {
+    "logical_anticommutes": true,
+    "not_in_rowspace_HZ": true,
+    "syndrome_zero": true,
+    "valid": true,
+    "weight": 16
+  },
+  "inherited_audit_replays": [
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round31-2026-12-03/AG1/AG1.1/drat_proofs/Symons192_ag_w15_secR.drat",
+      "drat_sha256": "de6ad90d6727814ca3b26d3fade92d46044b9b6559d308aabbee1ed57d6beeb6",
+      "rc": 0,
+      "tag": "Symons192_ag_w15_secR",
+      "verified": true,
+      "wall_s": 0.125
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C00017_d10.drat",
+      "drat_sha256": "0c87f74609849bf33215b05cc525a29e85c759d6650b20368d3a843000881951",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C00017_d10",
+      "verified": true,
+      "wall_s": 41.851
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C00188_d11.drat",
+      "drat_sha256": "f80187d2bb4f969778d91c167df1d3d3b5c62cccc749502d8ecdb5ad70240e05",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C00188_d11",
+      "verified": true,
+      "wall_s": 4.786
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01081_d13.drat",
+      "drat_sha256": "a6e0f907098c4658dd38c65607966f2a17cb122ed1cfbeaf155f9f3799f10fa6",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01081_d13",
+      "verified": true,
+      "wall_s": 11.894
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01110_d14.drat",
+      "drat_sha256": "a4f2fd6ae05653c1e266d47d41ff3147e409b6e336acbcd9735ab0bdac236545",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01110_d14",
+      "verified": true,
+      "wall_s": 74.915
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01143_d12.drat",
+      "drat_sha256": "27279ea5b26929cc7b31069e2ef5727a2f3058599fd2aaf7a1d82a7f4437d44a",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01143_d12",
+      "verified": true,
+      "wall_s": 4.255
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01179_d14.drat",
+      "drat_sha256": "c93dfe897291b85aa7bdc8dbaa3d42affa6a4c536354279cd4e315ce1c1d1421",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01179_d14",
+      "verified": true,
+      "wall_s": 16.698
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01217_d15.drat",
+      "drat_sha256": "bb5132c747ca4a35e787ab8c8ad4d5a2d9d4914be145eed95eba77243e8b8646",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01217_d15",
+      "verified": true,
+      "wall_s": 4.463
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01257_d12.drat",
+      "drat_sha256": "b32338e690caee6e3ba1ece6c27870657513b858a14392e6b55710f354e70de4",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01257_d12",
+      "verified": true,
+      "wall_s": 32.897
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01299_d14.drat",
+      "drat_sha256": "14d06c8fbcc70b479131ffbb92a4e3ec2efa5bb7452756937aba4b07daaed321",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01299_d14",
+      "verified": true,
+      "wall_s": 10.052
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01333_d12.drat",
+      "drat_sha256": "5a3d2d78557a3aea222bf71770c7b59245ca8d0468e67cc2339f7c94f518fa50",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01333_d12",
+      "verified": true,
+      "wall_s": 26.001
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01383_d12.drat",
+      "drat_sha256": "cc52294eef7856eb959337e0c7a9396e009a93e1bc0c6b6988ca220426d7c801",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01383_d12",
+      "verified": true,
+      "wall_s": 4.28
+    },
+    {
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round32-2026-12-03/AH1/AH1.1/drat_proofs/Symons192_ah_w15_C01417_d14.drat",
+      "drat_sha256": "6c07676eaa64b51ca6b8c429eba291be70931aa0edec317719474ec3adbfdcba",
+      "rc": 0,
+      "tag": "Symons192_ah_w15_C01417_d14",
+      "verified": true,
+      "wall_s": 9.18
+    }
+  ],
+  "input_shas": {
+    "HX_sha256": "7a14b99a12717905cde4b2879a310e2058fd4e445e8c17fec97e8912f88b43e3",
+    "HZ_sha256": "03cfe74762f9401f3ca8e465e74ec15d27d0095a9dff9dc887501df7b354e837",
+    "LX_sha256": "b0bc3f6ba5a472679292cdea3a694e0d7491dd2869bcb2304046b9cee2f73ff7",
+    "ag2_2_sector_sym_lean_sha256": "2e3fbcfe5a720267aeb98b32e4fb700c451a12e3c3e86bbb260d32faf930519e",
+    "ah1_1_w15_full_leaves_jsonl_sha256": "7aba6df9fbc6bcc551c9de1113a75673a6cf23a9f221270d66bda2989064bd19",
+    "base_cnf_w15_sha256": "2483ca020acc86eb478de0f02778051bbe33b40e29f94c168be2790cd85e7746"
+  },
+  "k": 20,
+  "l": 24,
+  "m": 4,
+  "n": 192,
+  "published_reference": "Symons-Rajput-Browne arXiv:2511.13560 (published [[192, 20, <= 16]])",
+  "sector_symmetry_proof": "AG2.2 ANTIGRAVITY_AG2_2_AbelianBBSectorSymmetry.lean (Lean 4.36.0 + nanoda_bin universal d_X = d_Z)",
+  "status_label": "PROVEN_INTERVAL_d_in_[15,16]",
+  "w15_settlement": {
+    "ai1_1_drat_files_on_disk": 1168,
+    "ai1_1_stray_unreferenced_files": 0,
+    "full_jsonl_path": "/lab/qforge-atlas/external/antigravity-lane/round33-2026-12-04/AI1/AI1.1/symons192_w15_full_leaves.jsonl",
+    "full_jsonl_sha256": "5b81cd98e4a40a699f6691a911cdf7a5c4153a71eba14cb53a769d7f72045502",
+    "inherited_ag1_1_leaves": 335,
+    "inherited_ah1_1_leaves": 240,
+    "new_ai1_1_drat_bytes": 71052217667,
+    "new_ai1_1_leaves": 1168,
+    "partition_fraction": "522449/524288",
+    "partition_pct": 99.649239,
+    "prefix_free": true,
+    "remaining_cubes": 51,
+    "sec_r_leaf": {
+      "drat_bytes": 417593,
+      "drat_path": "/lab/qforge-atlas/external/antigravity-lane/round31-2026-12-03/AG1/AG1.1/drat_proofs/Symons192_ag_w15_secR.drat",
+      "drat_sha256": "de6ad90d6727814ca3b26d3fade92d46044b9b6559d308aabbee1ed57d6beeb6",
+      "kind": "sec_r",
+      "max_w": 15,
+      "origin": "AG1.1",
+      "tag": "Symons192_ag_w15_secR",
+      "wall_s": 0.135
+    },
+    "status": "BUDGET_OR_DEPTH_EXHAUSTED",
+    "total_drat_bytes_combined": 104138466796,
+    "total_sec_l_leaves": 1743
+  },
+  "wall_s": 6764.278,
+  "witness_support": [
+    29,
+    49,
+    60,
+    68,
+    75,
+    83,
+    87,
+    91,
+    103,
+    121,
+    126,
+    161,
+    177,
+    182,
+    187,
+    189
+  ],
+  "workers": 28
+}

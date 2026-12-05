@@ -1,0 +1,38 @@
+HX match True 7a14b99a12717905cde4b2879a310e2058fd4e445e8c17fec97e8912f88b43e3
+HZ match True
+LX match True
+witness_check {'weight': 16, 'syndrome_zero': True, 'logical_anticommutes': True, 'not_in_rowspace_HZ': True, 'valid': True}
+partition 522449/524288 99.64923858642578
+claimed 522449/524288 99.649239
+prefix_free_cert True
+ae12_prefix_free True
+base_cnf match True 2483ca020acc86eb478de0f02778051bbe33b40e29f94c168be2790cd85e7746
+DRAT Symons192_ai_w15_C02122_d18 True ['c verification time: 1.344 seconds']
+DRAT Symons192_ai_w15_C02517_d18 True ['c verification time: 1.571 seconds']
+DRAT Symons192_ai_w15_C02912_d16 True ['c verification time: 1.863 seconds']
+DRAT Symons192_ai_w15_C02502_d15 True ['c verification time: 1.601 seconds']
+DRAT Symons192_ai_w15_C03745_d17 True ['c verification time: 2.065 seconds']
+DRAT Symons192_ai_w15_C03171_d15 True ['c verification time: 1.362 seconds']
+{
+ "hx_hz_lx_sha_ok": true,
+ "witness": {
+  "weight": 16,
+  "syndrome_zero": true,
+  "logical_anticommutes": true,
+  "not_in_rowspace_HZ": true,
+  "valid": true
+ },
+ "partition": "522449/524288",
+ "base_cnf_ok": true,
+ "drat_ok": "6/6"
+}
+,
+   "depth": 15,
+   "verified": true,
+   "tail": [
+    "c verification time: 1.362 seconds"
+   ]
+  }
+ ],
+ "drat_ok": "6/6"
+}
