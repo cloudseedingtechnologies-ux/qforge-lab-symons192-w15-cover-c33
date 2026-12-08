@@ -1,18 +1,57 @@
 # qforge-lab-symons192-w15-cover-c33
 
-Symons-192 weight-≤15 DRAT cover ledger from Campaign 33 AI1.1 (qforge-lab).
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Claim (honest)
-- Cover fraction **522449 / 524288 = 99.649239%** (prefix-free), **51** open cubes remaining.
-- Label: `PROVEN_INTERVAL_d_in_[15,16]` (DRAT lower bound 15; explicit weight-16 logical witness).
-- `QPU = false`, `clay_proof = 0`. Exact distance **not** settled.
-- Part B CUDA Relay-BP results include **5 statistically significant regressions** vs BP+OSD_CS(4) (disclosed in certified JSON).
+Campaign 33 ledger for the Symons-192 cover that DRAT-certifies **no logical of weight ≤ 15**, together with a weight-16 upper-bound witness. This is the pre-closure package; the later exact `d=16` settlement lives in `qforge-lab-symons192-exact-d16-closure`.
 
-## What is NOT in this repo
-Bulk `.drat` proof files (~70GB+) are omitted. The jsonl lists paths/sha256s for local replay.
+Classical SAT/DRAT only; no quantum hardware used.
 
-## Independent audit (Charmander Phase A)
-HX/HZ/LX sha match, weight-16 witness valid, partition recomputed, prefix-free, 0 stray DRAT refs, 6/6 live `drat-trim` samples VERIFIED, checkpoint binding recomputes from disk.
+## Key results
+
+| Item | Value | Framing | Source |
+|---|---|---|---|
+| Code | Symons-192-20-w8 `[[192,20]]` | parameters | `ledger/symons192_part_a_settled.json` |
+| DRAT lower bound | **`d ≥ 15`** | certified lower bound | same (`drat_certified_lower_bound`) |
+| Upper witness weight | **16** | constructive upper bound | `exact_upper_bound_witness_weight` |
+| Exact settlement in this repo | `false` | see sister repo for exact d=16 | `exact_distance_settled` |
+
+## How to verify
+
+```bash
+python3 -c "import json; d=json.load(open('ledger/symons192_part_a_settled.json')); print(d['drat_certified_lower_bound'], d['exact_upper_bound_witness_weight'], d['exact_distance_settled'])"
+```
+
+## Layout
+
+- `ledger/` — settled JSON, certified receipt, leaf cover jsonl
+- `receipts/` — audit notes (if present)
+
+## Scope and limits
+
+- This package certifies `d ≥ 15` with a weight-16 witness; it does **not** by itself claim exact `d=16` (`exact_distance_settled=false` here).
+
+## Related repos
+
+Other public `qforge-lab-*` packages in this org:
+
+- [qforge-lab-ai22-lean-affine-fonollosa](https://github.com/cloudseedingtechnologies-ux/qforge-lab-ai22-lean-affine-fonollosa) — Lean formalizations of an affine short discrete-log collision lemma and a Fonollosa upper-bound statement
+- [qforge-lab-bb-circuits](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-circuits) — Circuit-level checks for bivariate-bicycle qLDPC codes (schedules, Stim, DRAT)
+- [qforge-lab-bb-codes](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-codes) — Independent distance lower/upper checks for BB-144 and BB-192
+- [qforge-lab-bb-w7-asymmetric-c34prep](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-w7-asymmetric-c34prep) — Asymmetric weight-7 bivariate-bicycle constructions and prep artifacts
+- [qforge-lab-bh4-catalog](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bh4-catalog) — Catalog of BH4-related finite constructions and checkers
+- [qforge-lab-carbon-lean-c34prep](https://github.com/cloudseedingtechnologies-ux/qforge-lab-carbon-lean-c34prep) — Carbon/Cobalt Lean 4.36 dual-kernel proof suite (#1–#38)
+- [qforge-lab-fonollosa-n10-641-755](https://github.com/cloudseedingtechnologies-ux/qforge-lab-fonollosa-n10-641-755) — Fonollosa N_min(10) band receipts for moduli 641–755
+- [qforge-lab-fonollosa-n10-closure-1016](https://github.com/cloudseedingtechnologies-ux/qforge-lab-fonollosa-n10-closure-1016) — Conditional exact settlement N_min(10)=1016 with 569–1015 chain
+- [qforge-lab-lean-fonollosa-bb](https://github.com/cloudseedingtechnologies-ux/qforge-lab-lean-fonollosa-bb) — Lean + ledger tooling around Fonollosa / BB finite results
+- [qforge-lab-lean-qpe](https://github.com/cloudseedingtechnologies-ux/qforge-lab-lean-qpe) — Lean formalizations of QPE coset law and Shor end-to-end lemmas
+- [qforge-lab-nonabelian-2bga-w8-sl2f8-z127](https://github.com/cloudseedingtechnologies-ux/qforge-lab-nonabelian-2bga-w8-sl2f8-z127) — Non-abelian 2BGA / SL(2,F8) distance frontier (exact and upper bounds)
+- [qforge-lab-nonabelian-frobenius-bb-w7](https://github.com/cloudseedingtechnologies-ux/qforge-lab-nonabelian-frobenius-bb-w7) — Non-abelian Frobenius BB codes with exact zero-DRAT distances
+- [qforge-lab-shor-credit-study](https://github.com/cloudseedingtechnologies-ux/qforge-lab-shor-credit-study) — Finite classical Shor post-processing credit study with null baselines
+- [qforge-lab-starlight-30q-frobenius-v164](https://github.com/cloudseedingtechnologies-ux/qforge-lab-starlight-30q-frobenius-v164) — ≤30-qubit classical Frobenius statevector kernels + V164 exact-integer LLL
+- [qforge-lab-starlight-lightning](https://github.com/cloudseedingtechnologies-ux/qforge-lab-starlight-lightning) — Starlight/Lightning quantum-language and simulation stack artifacts
+- [qforge-lab-symons192-exact-d16-closure](https://github.com/cloudseedingtechnologies-ux/qforge-lab-symons192-exact-d16-closure) — EXACT distance d=16 closure for Symons-192 [[192,20]]
+- [qforge-lab-zerospill-sm86-gpu-engines](https://github.com/cloudseedingtechnologies-ux/qforge-lab-zerospill-sm86-gpu-engines) — Zero-spill sm_86 GPU engines: live Fonollosa beachhead + pre-silicon stacks
 
 ## License
-MIT.
+
+MIT — see [`LICENSE`](LICENSE).
